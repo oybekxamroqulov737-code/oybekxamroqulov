@@ -1,0 +1,148 @@
+body{                     
+   
+   background-color: #171717;
+}
+.container{
+    width: 1140px;
+    margin: 0 auto;
+    
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    color: #FFFFFF;
+    font-family: sans-serif;
+}
+ul{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+.hero{
+    display: flex;
+    justify-content: space-between   ;
+    align-items: center;
+}
+.img1{
+    border-radius: 50%;
+    border: 10px solid black;
+}
+.right{
+    font-family:sans-serif     ;
+     color: #FFFFFF;    
+}
+h2{
+    font-size: 48px;
+}
+.right p{
+    color: #828282;
+    font-size: 18px;
+}
+.cnt-btn{
+     padding-top: 12px;
+    padding-bottom: 12px;
+    padding-right: 34px;
+    padding-left: 34px;
+    color:#FFFFFF;
+    background: Green ;
+     border: none;
+    border: 2px solid #FFFFFF;
+    font-family:sans-serif;
+}
+.work-btn{
+     padding-top: 12px;
+    padding-bottom: 12px;
+    padding-right: 34px;
+    padding-left: 34px;
+    color:#FFFFFF;
+    background: transparent ;
+    border: none;
+    border: 2px solid #FFFFFF;
+    font-family: sans-serif;
+}
+
+.item1{
+    text-align: center;
+    padding-left: 347px;
+    padding-right: 348px;
+    color: #FFFFFF;
+    font-family: sans-serif;
+}
+.item1 h1{
+    font-size: 48px;
+}
+.cards{
+    color: #FFFFFF;
+    font-family: sans-serif;
+    justify-content: center;
+    display: flex;
+    gap: 108px;
+
+}
+.third h3{
+    font-size: 48px;
+    color: #FFFFFF;
+    font-family: sans-serif;
+    text-align: center;
+}
+.card{
+text-align: center;
+}   
+.cards2{
+    display: flex;
+    gap: 60px;
+}
+.card2{
+    width: 349px;
+    height: 241px;
+    background-color: #212121;
+}
+.card2 h4{
+    text-align: center;
+    font-size: 36px;
+    font-family: sans-serif;
+    color: #535353;
+}
+.card2 img{
+    padding-left: 45px;
+    padding-top: 30px;
+}
+.word2 h3{
+    font-size: 48px;
+    color: #FFFFFF;
+    text-align: center;
+    font-family: sans-serif;
+}
+.cards3{
+    width: 1168px;
+    height: 300px;
+    background-color: #333333;
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+}
+.card3 h4{
+    color: #4F4F4F;
+    font-size: 72px;
+    font-family: sans-serif;
+}
+.card3 p{
+    font-size: 26px;
+    color: green;
+    font-family: sans-serif;
+}
+.word4 h4{
+    font-size: 48px;
+    color: #FFFFFF;
+    font-family: sans-serif;
+    text-align: center;
+}
+.cards4{
+display: flex;
+border: 2px solid red;
+}
+.card4{
+    font-size: 14px;
+    color: #4F4F4F;
+    background-color: #171717;
+}
